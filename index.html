@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf7ef">
+  <meta name="description" content="სალისი — ტკბილი და გემრიელი არჩევანი ყოველდღე.">
+
+  <title>სალისი — საკონდიტრო და მენიუ</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+Georgian:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="dark-mode">
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="სალისი — მთავარზე">
+      <span class="brand-mark">ს</span>
+      <span class="brand-name">
+        სალისი<span class="brand-dot">.</span>
+        <small>საკონდიტრო • გემრიელი დღეები</small>
+      </span>
+    </a>
+
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-label="მენიუს გახსნა"
+      aria-expanded="false"
+    >
+      ☰
+    </button>
+
+    <nav class="main-nav" aria-label="მთავარი ნავიგაცია">
+      <a href="#home">მთავარი</a>
+      <a href="#menu">მენიუ</a>
+      <a href="#about">ჩვენ შესახებ</a>
+      <a class="nav-cta" href="#contact">დაგვიკავშირდი <span>↗</span></a>
+    </nav>
+
+    <button
+      class="theme-toggle"
+      id="theme-toggle"
+      type="button"
+      aria-label="ღია თემის ჩართვა"
+    >
+      ☀️
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> ახლად მომზადებული, გულით</p>
+
+        <h1>ყოველ <br>დღე <em>პატარა სიხარული.</em></h1>
+
+        <p class="hero-copy">
+          ტკბილი ეკლერიდან ოჯახურ პიცამდე — იპოვე შენი საყვარელი გემო „სალისის“ მენიუში.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#menu">
+            მენიუს ნახვა <span>↓</span>
+          </a>
+          <a class="text-link" href="#about">
+            გაიგე მეტი <span>↗</span>
+          </a>
+        </div>
+
+        <div class="hero-note">
+          <span class="note-icon">✳</span>
+          <span>ყოველი შეკვეთა<br><b>სიყვარულით მზადდება</b></span>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="დესერტებისა და ცომეულის ილუსტრაცია">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="hero-sun"></div>
+        <div class="hero-food">🥐</div>
+        <div class="hero-cookie">🍪</div>
+        <div class="hero-flower">✿</div>
+
+        <div class="art-caption">
+          <span>01 / 03</span>
+          <i></i>
+          <span>ხელნაკეთი გემო</span>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#menu">
+        <span></span> ჩამოსქროლე
+      </a>
+    </section>
+
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span></span> გემრიელი არჩევანი</p>
+          <h2>ჩვენი <em>მენიუ</em></h2>
+        </div>
+
+        <p class="section-intro">
+          აირჩიე რაც მოგწონს — ყველაფერი მზადდება ახალი და სიყვარულით.
+        </p>
+      </div>
+
+      <div class="menu-tools">
+        <div class="filters" role="group" aria-label="მენიუს კატეგორიები">
+          <button class="filter active" data-filter="all">ყველა</button>
+          <button class="filter" data-filter="ტკბილეული">ტკბილეული</button>
+          <button class="filter" data-filter="ცომეული">ცომეული</button>
+          <button class="filter" data-filter="შემწვარი">შემწვარი კერძები</button>
+          <button class="filter" data-filter="სალათები">სალათები</button>
+          <button class="filter" data-filter="სასმელები">სასმელები</button>
+        </div>
+
+        <select class="price-sort" id="price-sort" aria-label="ფასით დალაგება">
+          <option value="high">ფასი: მაღალი → დაბალი</option>
+          <option value="low">ფასი: დაბალი → მაღალი</option>
+        </select>
+
+        <span class="sample-label">საჩვენებელი მენიუ</span>
+      </div>
+
+      <section class="cart-panel" aria-labelledby="cart-title">
+        <div class="cart-heading">
+          <div>
+            <p class="eyebrow">შენი შეკვეთა</p>
+            <h3 id="cart-title">კალათა <span id="cart-count">0</span></h3>
+          </div>
+
+          <button class="clear-cart" id="clear-cart" type="button">
+            გასუფთავება
+          </button>
+        </div>
+
+        <div class="cart-items" id="cart-items" aria-live="polite">
+          <p class="cart-empty">ჯერ პროდუქტი არ დაგიმატებია.</p>
+        </div>
+
+        <div class="cart-total">
+          <span>ჯამი</span>
+          <strong id="cart-total">0 ₾</strong>
+        </div>
+        <button
+          class="button button-primary messenger-order-button"
+          id="send-messenger-order"
+          type="button"
+        >
+          შეკვეთის გაგრძელება Messenger-ში <span>↗</span>
+        </button>
+        <p id="messenger-order-status" role="status" aria-live="polite"></p>
+      </section>
+
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+
+      <p class="sample-note">
+        * პროდუქტები და ფასები დროებითი მაგალითებია — რეალური მენიუს მიღების შემდეგ შევცვლით.
+      </p>
+    </section>
+
+    <section class="promise" id="about">
+      <div class="promise-icon">✳</div>
+
+      <div>
+        <p class="eyebrow">სალისის საკონდიტრო</p>
+        <h2>გემო, რომელიც გაბრუნებს<br><em>ღრმა ბავშვობაში</em></h2>
+      </div>
+
+      <p class="promise-copy">
+        ჩვენ გვჯერა, რომ კარგი დღე ხშირად ერთი გემრიელი ლუკმით იწყება.
+        ამიტომ თითოეულ პროდუქტს ყურადღებით და გულით ვამზადებთ.
+      </p>
+
+      <span class="promise-spark">✦</span>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div>
+        <p class="eyebrow"><span></span> შეკვეთა და კითხვები</p>
+        <h2>გემრიელი რამ<br>გელოდებათ.</h2>
+        <p class="contact-copy">
+          დაგვიკავშირდი მენიუს, შეკვეთისა და ხელმისაწვდომობის შესახებ.
+        </p>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon">☎</div>
+        <p>ტელეფონი</p>
+        <strong id="phone-display">+995 577-12-44-17</strong>
+
+        <button
+          id="copy-phone-button"
+          class="button button-primary"
+          type="button"
+          hidden
+        >
+          ნომრის დაკოპირება <span>⧉</span>
+        </button>
+
+        <a
+          class="facebook-link"
+          href="https://www.facebook.com/groups/2395798674056319/user/61560840190104/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>f</span> ჩვენი Facebook ჯგუფი ↗
+        </a>
+
+        <small>მიტანა ამ ეტაპზე არ არის ხელმისაწვდომი.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home">
+      <span class="brand-mark">ს</span>
+      <span class="brand-name">სალისი<span class="brand-dot">.</span></span>
+    </a>
+
+    <p>გემრიელი დღეები იწყება აქ.</p>
+    <span>© <span id="year"></span> სალისი</span>
+  </footer>
+</body>
+</html>
